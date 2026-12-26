@@ -15,24 +15,10 @@ proxies:
   servername: freenettunneling.sahanwickraramasinghe.tech
   network: ws
   ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /
     headers:
       Host: freenettunneling.sahanwickraramasinghe.tech
 - name: 🌐 其他地区 (Other) 02 - xiaohe
-  type: vless
-  server: www.npmjs.com
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 03 - xiaohe
   type: vless
   server: 172.67.156.147
   port: 443
@@ -46,23 +32,37 @@ proxies:
     path: /tyxyws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 04 - xiaohe
+- name: 🌐 其他地区 (Other) 03 - xiaohe
   type: vless
-  server: 188.114.98.0
+  server: 162.159.249.219
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: b538377e-c372-414d-bd02-becfed21852f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: shazam.wbciran.com
   network: ws
   ws-opts:
-    path: /
+    path: /u7HtaBd
     headers:
-      Host: xx.jimobenpao.com
+      Host: shazam.wbciran.com
+- name: 🌐 其他地区 (Other) 04 - xiaohe
+  type: vless
+  server: 104.16.231.132
+  port: 443
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: lay-prairie-corporation-lines.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /AXiiovrXQp
+    headers:
+      Host: lay-prairie-corporation-lines.trycloudflare.com
 - name: 🌐 其他地区 (Other) 05 - xiaohe
   type: vless
-  server: 104.21.90.210
+  server: 104.17.134.117
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -76,21 +76,21 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 06 - xiaohe
   type: vless
-  server: 104.17.145.43
-  port: 8443
-  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+  server: icook.hk
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: uk.safebridge.ir
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /
     headers:
-      Host: uk.safebridge.ir
+      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 07 - xiaohe
   type: vless
-  server: 172.67.161.104
+  server: 104.18.40.199
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -104,7 +104,7 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 08 - xiaohe
   type: vless
-  server: 104.17.135.4
+  server: 104.16.180.112
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -118,7 +118,7 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 09 - xiaohe
   type: vless
-  server: 172.67.74.177
+  server: 104.21.90.210
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -132,17 +132,18 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 10 - xiaohe
   type: vless
-  server: 104.26.0.1
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  server: 172.64.150.17
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /
     headers:
-      Host: eu02.123450908.xyz
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
