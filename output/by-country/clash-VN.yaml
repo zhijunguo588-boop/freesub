@@ -21,7 +21,7 @@ proxies:
   skip-cert-verify: true
 - name: 🇻🇳 VN 03 - xiaohe
   type: ss
-  server: 171.244.3.5
+  server: 123.31.38.177
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
